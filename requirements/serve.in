@@ -1,11 +1,11 @@
 # Runtime dependencies of the serving image. Keep in sync with [project.dependencies] in
 # pyproject.toml. Lock with scripts/lock_requirements.sh.
-numpy>=1.26
+numpy>=2.5.5
 pillow>=10
-pydantic>=2.6
-pyyaml>=6
-fastapi>=0.110
-uvicorn[standard]>=0.29
-python-multipart>=0.0.9
-onnxruntime>=1.18
-prometheus-client>=0.20
+pydantic>=2.14.4
+pyyaml>=6.0.5
+fastapi>=0.168.3
+uvicorn[standard]>=0.58.0
+python-multipart>=0.0.37
+onnxruntime>=1.32.0
+prometheus-client>=0.27.0
